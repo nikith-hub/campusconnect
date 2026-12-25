@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampusConnect | Student Community</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="authScreen">
+  <div class="auth-card">
+    <h1>🎓 CampusConnect</h1>
+    <p>Your campus. Your community. Your future.</p>
+
+    <div id="loginPanel">
+      <h2>Welcome Back!</h2>
+      <form id="loginForm">
+        <input id="loginEmail" type="email" placeholder="Email address" required>
+        <input id="loginPassword" type="password" placeholder="Password" required>
+        <button class="primary-btn">Login</button>
+      </form>
+      <button id="demoLogin" class="secondary-btn">Explore Demo Account</button>
+      <p>New student? <a href="#" id="showRegister">Create Account</a></p>
+    </div>
+
+    <div id="registerPanel" class="hidden">
+      <h2>Create Account</h2>
+      <form id="registerForm">
+        <input id="regName" placeholder="Full name" required>
+        <input id="regEmail" type="email" placeholder="Email" required>
+        <input id="regPassword" type="password" minlength="6" placeholder="Password (6+ characters)" required>
+        <input id="regCollege" placeholder="College name" required>
+        <select id="regDept">
+          <option>ECE</option><option>CSE</option><option>EEE</option>
+          <option>Mechanical</option><option>Civil</option>
+        </select>
+        <select id="regYear">
+          <option>1st Year</option><option>2nd Year</option>
+          <option>3rd Year</option><option>4th Year</option>
+        </select>
+        <button class="primary-btn">Register</button>
+      </form>
+      <p>Already registered? <a href="#" id="showLogin">Login</a></p>
+    </div>
+  </div>
+</section>
+
+<div id="app" class="hidden">
+  <header class="topbar">
+    <h2>🎓 CampusConnect</h2>
+    <input id="globalSearch" placeholder="Search students or posts...">
+    <div class="top-actions">
+      <button id="themeBtn">🌙</button>
+      <button id="topNotify">🔔</button>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div id="sideNav"></div>
+    </aside>
+
+    <main id="content"></main>
+
+    <aside class="rightbar">
+      <div class="card">
+        <h3>👥 People you may know</h3>
+        <div id="suggestions"></div>
+      </div>
+      <div class="card">
+        <h3>📅 Upcoming Events</h3>
+        <div id="upcoming"></div>
+      </div>
+    </aside>
+  </div>
+
+  <nav id="mobileNav"></nav>
+</div>
+
+<div id="modalRoot"></div>
+<div id="toastRoot"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
